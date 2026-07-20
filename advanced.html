@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Google - Búsqueda avanzada</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__left">
+            <a href="index.html">Búsqueda de Google</a>
+        </div>
+        <div class="header__right">
+            <span class="material-icons">apps</span>
+            <span class="material-icons perfil">account_circle</span>
+        </div>
+    </header>
+
+    <main class="avanzada-contenedor">
+        
+        <h2>Búsqueda avanzada</h2>
+        <div class="linea-divisoria"></div>
+
+        <p class="instruccion-principal">Busca páginas que tengan...</p>
+
+        <form action="https://www.google.com/search" method="GET" class="formulario-avanzado">
+
+            <div class="fila-formulario">
+                <label for="as_q">Todas estas palabras:</label>
+                <input type="text" id="as_q" name="as_q" class="campo-avanzado">
+            </div>
+
+            <div class="fila-formulario">
+                <label for="as_epq">Esta frase exacta:</label>
+                <input type="text" id="as_epq" name="as_epq" class="campo-avanzado">
+            </div>
+
+            <div class="fila-formulario">
+                <label for="as_oq">Cualquiera de estas palabras:</label>
+                <input type="text" id="as_oq" name="as_oq" class="campo-avanzado">
+            </div>
+
+            <div class="fila-formulario">
+                <label for="as_eq">Ninguna de estas palabras:</label>
+                <input type="text" id="as_eq" name="as_eq" class="campo-avanzado">
+            </div>
+
+            <div class="fila-formulario boton-fila">
+                <div></div> <button type="submit" class="boton-avanzado">Búsqueda avanzada</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

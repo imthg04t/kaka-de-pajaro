@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Imágenes</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- La barra de arriba -->
+    <header class="header">
+        <div class="header__left">
+            <a href="index.html">Búsqueda de Google</a>
+        </div>
+        <div class="header__right">
+            <a href="index.html">Gmail</a>
+            <span class="material-icons">apps</span>
+            <span class="material-icons perfil">account_circle</span>
+        </div>
+    </header>
+
+    <!-- El centro de la página -->
+    <main class="buscador-contenedor">
+        
+        <!-- El logo con la palabra "imágenes" -->
+        <div class="logo-imagenes-contenedor">
+            <img class="logo" src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google">
+            <span class="etiqueta-imagenes">imágenes</span>
+        </div>
+
+        <!-- El buscador de fotos -->
+        <form action="https://www.google.com/search" method="GET" class="formulario-busqueda">
+            
+            <!-- Esto hace la magia para que Google busque solo imágenes -->
+            <input type="hidden" name="tbm" value="isch">
+            
+            <div class="caja-busqueda">
+                <span class="material-icons icono-buscar">search</span>
+                <input type="text" name="q" placeholder="Buscar imágenes">
+                <span class="material-icons icono-camara">photo_camera</span>
+            </div>
+
+            <div class="botones-contenedor">
+                <button type="submit">Buscar imágenes</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
